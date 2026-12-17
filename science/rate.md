@@ -49,7 +49,7 @@ For a uniform prior, only $`\alpha_r=1`$ is nonzero and the bounds reduce to the
 
 Measuring the environmental label in its canonical basis, encoding the result, taking the maximum-posterior decision, and applying the inverse guessed unitary gives $`P_{\rm cl}(\pi,W)`$. The corrected identity branch has probability $`P_{\rm cl}(\pi,W)`$, while incorrect corrected unitaries are traceless by Hilbert–Schmidt orthogonality. Their Choi vectors are orthogonal to the identity Choi vector. Convexity and that orthogonality show that this channel simultaneously has entanglement fidelity $`P_{\rm cl}(\pi,W)`$ and half-diamond error $`1-P_{\rm cl}(\pi,W)`$.
 
-For the converse let $`D=\operatorname{diag}(\pi)`$ and let the bath's true POVM have effects $`E_y`$. The effect associated with a reported output $`z`$ is
+For the converse let $`D=\mathrm{diag}(\pi)`$ and let the bath's true POVM have effects $`E_y`$. The effect associated with a reported output $`z`$ is
 
 ```math
 B_z=\sum_y W(z\mid y)E_y .

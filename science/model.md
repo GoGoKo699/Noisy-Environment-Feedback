@@ -14,7 +14,7 @@ V|\psi\rangle=\sum_{i=1}^r\sqrt{p_i}\,U_i|\psi\rangle_D\otimes |i\rangle_E,
 \sum_i p_i=1,\quad p_i\geq0.
 ```
 
-Each $`U_i`$ is a known unitary on the same $`d`$-dimensional data space. We assume Hilbert–Schmidt orthogonality, $`\operatorname{Tr}(U_i^\dagger U_j)=d\,\delta_{ij}`$, except where expressly discussed as a limitation. Hence $`1\leq r\leq d^2`$. The principal uniform theorem sets $`p_i=1/r`$. The biased dephasing theorem sets $`d=r=2`$, $`U_1=I`$, $`U_2=Z`$ and probabilities $`p,1-p`$.
+Each $`U_i`$ is a known unitary on the same $`d`$-dimensional data space. We assume Hilbert–Schmidt orthogonality, $`\mathrm{Tr}(U_i^\dagger U_j)=d\,\delta_{ij}`$, except where expressly discussed as a limitation. Hence $`1\leq r\leq d^2`$. The principal uniform theorem sets $`p_i=1/r`$. The biased dephasing theorem sets $`d=r=2`$, $`U_1=I`$, $`U_2=Z`$ and probabilities $`p,1-p`$.
 
 The unread channel is $`\mathcal N(\rho)=\sum_i p_iU_i\rho U_i^\dagger`$. The specified **purification** is an extra resource: the completely positive map by itself does not promise that its environment is available coherently. If a minimal dilation is realized in a unitarily rotated environment basis, a helper with full known coherent access can absorb that rotation into the POVM. An inaccessible part of the purification, or an already dephased record, changes the task.
 
@@ -43,7 +43,7 @@ A fixed-length memoryless block of $`m`$ report uses is included by taking $`W^{
 
 ## Two exact objectives
 
-Let $`|\Phi_d\rangle=d^{-1/2}\sum_{a=1}^d |a\rangle_R|a\rangle_D`$ denote a **normalized** maximally entangled state, and $`\Phi_d=|\Phi_d\rangle\langle\Phi_d|`$. Define the normalized Choi state $`J(\mathcal C)=(\operatorname{id}_R\otimes\mathcal C)(\Phi_d)`$.
+Let $`|\Phi_d\rangle=d^{-1/2}\sum_{a=1}^d |a\rangle_R|a\rangle_D`$ denote a **normalized** maximally entangled state, and $`\Phi_d=|\Phi_d\rangle\langle\Phi_d|`$. Define the normalized Choi state $`J(\mathcal C)=(\mathrm{id}_R\otimes\mathcal C)(\Phi_d)`$.
 
 1. The all-trials entanglement fidelity relative to identity is
 
@@ -57,7 +57,7 @@ This is overlap with a pure state (no square root). It lies in $`[0,1]`$. Larger
 
 ```math
 \delta_\diamond(\mathcal C)
-=\tfrac12\|\mathcal C-\operatorname{id}_D\|_\diamond.
+=\tfrac12\|\mathcal C-\mathrm{id}_D\|_\diamond.
 ```
 
 The diamond norm is the completely bounded trace norm; for two channels it suffices to test states including a reference of dimension $`d`$. Smaller is better. The optimized objectives are $`F^\star_e=\max_{\{E_y\},\{\mathcal R_z\}}F_e(\mathcal C)`$ and $`\delta_\diamond^\star=\min_{\{E_y\},\{\mathcal R_z\}}\delta_\diamond(\mathcal C)`$. Finite-dimensional compactness ensures the optima are attained.

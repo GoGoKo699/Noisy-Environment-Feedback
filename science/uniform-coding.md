@@ -27,7 +27,7 @@ The equality concerns the optimum under the stated access model, not every schem
 Set $`|u_i\rangle=(I_R\otimes U_i)|\Phi_d\rangle`$. Orthogonality implies
 
 ```math
-\langle u_i|u_j\rangle=\frac1d\operatorname{Tr}(U_i^\dagger U_j)=\delta_{ij}.
+\langle u_i|u_j\rangle=\frac1d\mathrm{Tr}(U_i^\dagger U_j)=\delta_{ij}.
 ```
 
 Thus $`L:|i\rangle\mapsto |u_i\rangle`$ is an isometric embedding of $`\mathbb C^r`$ into the Choi space. The purified Choi vector before detection is $`r^{-1/2}\sum_i|u_i\rangle|i\rangle_E`$. After the receiver obtains $`z`$, the subnormalized Choi state (before recovery) is
@@ -41,21 +41,21 @@ Thus $`L:|i\rangle\mapsto |u_i\rangle`$ is an isometric embedding of $`\mathbb C
 The transpose is in the fixed error basis, and it preserves eigenvalues. For any conditional CPTP receiver map $`\mathcal R_z`$, define
 
 ```math
-H_z=(\operatorname{id}_R\otimes\mathcal R_z^\dagger)(\Phi_d).
+H_z=(\mathrm{id}_R\otimes\mathcal R_z^\dagger)(\Phi_d).
 ```
 
 Its adjoint is completely positive, so $`H_z\succeq0`$. The normalized Choi convention gives
 
 ```math
-\operatorname{Tr}H_z
-=\operatorname{Tr}\!\left[\Phi_d(I_R\otimes\mathcal R_z(I_D))\right]
-=\frac{\operatorname{Tr}\mathcal R_z(I_D)}{d}=1.
+\mathrm{Tr}H_z
+=\mathrm{Tr}\!\left[\Phi_d(I_R\otimes\mathcal R_z(I_D))\right]
+=\frac{\mathrm{Tr}\mathcal R_z(I_D)}{d}=1.
 ```
 
 The last step uses trace preservation, **not unitality**. This is why the bound applies to general recovery channels, rather than assuming a unitary recovery. It follows that
 
 ```math
-F_e(\mathcal C)=\sum_z\operatorname{Tr}(H_z\sigma_z)
+F_e(\mathcal C)=\sum_z\mathrm{Tr}(H_z\sigma_z)
 \leq\sum_z\lambda_{\max}(\sigma_z)
 =\frac1r\sum_z\lambda_{\max}(F_z).\tag{1}
 ```
@@ -114,7 +114,7 @@ Each sampled frame supplies an admissible multiset of $`r`$ classical codewords.
 
 ### Alternative derivation from the signaling-dimension theorem
 
-For each $`z`$ pick an eigenstate $`\rho_z`$ of $`F_z`$ with maximum eigenvalue. The column-stochastic matrix $`B(y|z)=\operatorname{Tr}(\rho_zE_y)`$ is obtainable by measuring $`r`$-dimensional states with a fixed POVM. Frenkel and Weiner, [Classical information storage in an n-level quantum system](https://arxiv.org/abs/1304.5723), Theorem 3, show that the convex hull of such matrices equals the classical convex hull of deterministic column-stochastic matrices having at most $`r`$ nonzero rows. Hence for the linear objective
+For each $`z`$ pick an eigenstate $`\rho_z`$ of $`F_z`$ with maximum eigenvalue. The column-stochastic matrix $`B(y|z)=\mathrm{Tr}(\rho_{z}E_{y})`$ is obtainable by measuring $`r`$-dimensional states with a fixed POVM. Frenkel and Weiner, [Classical information storage in an n-level quantum system](https://arxiv.org/abs/1304.5723), Theorem 3, show that the convex hull of such matrices equals the classical convex hull of deterministic column-stochastic matrices having at most $`r`$ nonzero rows. Hence for the linear objective
 
 ```math
 \sum_{z,y}W(z|y)B(y|z)=\sum_z\lambda_{\max}(F_z),
@@ -134,11 +134,11 @@ U_{j(z)}^\dagger U_i\,\rho\, U_i^\dagger U_{j(z)} .
 On a correctly decoded record the correction equals identity, and on an incorrect record the normalized Choi overlap with identity vanishes because
 
 ```math
-\frac1{d^2}|\operatorname{Tr}(U_{j(z)}^\dagger U_i)|^2
+\frac1{d^2}|\mathrm{Tr}(U_{j(z)}^\dagger U_i)|^2
 =\begin{cases}1,&j(z)=i,\\0,&j(z)\ne i.\end{cases}
 ```
 
-Thus $`F_e(\mathcal C)=P_{\mathrm{cl}}(r,W)`$, attaining the converse. Put $`P=P_{\mathrm{cl}}(r,W)`$. For $`P\lt 1`$, write the same corrected channel as $`P\operatorname{id}+(1-P)\mathcal M`$ where $`\mathcal M`$ is the normalized mixture of wrong-correction channels. The distance between channels is at most two in diamond norm, so $`\delta_\diamond(\mathcal C)\leq 1-P`$. At $`P=1`$, the channel is exactly identity.
+Thus $`F_e(\mathcal C)=P_{\mathrm{cl}}(r,W)`$, attaining the converse. Put $`P=P_{\mathrm{cl}}(r,W)`$. For $`P\lt 1`$, write the same corrected channel as $`P\mathrm{id}+(1-P)\mathcal M`$ where $`\mathcal M`$ is the normalized mixture of wrong-correction channels. The distance between channels is at most two in diamond norm, so $`\delta_\diamond(\mathcal C)\leq 1-P`$. At $`P=1`$, the channel is exactly identity.
 
 Conversely, every protocol has half-diamond error at least $`1-F_e(\mathcal C)`$ by the [Choi test](model.md#two-exact-objectives), and the fidelity converse imposes $`1-F_e(\mathcal C)\geq1-P`$. The maximizing classical code attains the lower bound with equality. This completes both halves of the theorem. Orthogonality of the unknown-input error *unitaries* is the key reason why the channel-level error equals the decoder failure probability; no assumption of distinguishable actual data outputs is needed.
 
@@ -163,7 +163,7 @@ For one uniformly phase-flipped qubit and a binary symmetric channel of crossove
 
 ```math
 \delta_\diamond^\star
-=\Pr(K>m/2)+\tfrac12\Pr(K=m/2),\qquad K\sim\operatorname{Binomial}(m,\epsilon).
+=\Pr(K>m/2)+\tfrac12\Pr(K=m/2),\qquad K\sim\mathrm{Binomial}(m,\epsilon).
 ```
 
 For $`m=3`$ it is $`3\epsilon^2-2\epsilon^3`$. No coherent environment readout can improve this error when supplied precisely the same three report uses. This example contrasts with the [biased case](biased-feedback.md), where choosing a coherent detector basis helps even with one noisy bit.

@@ -116,7 +116,7 @@ statements, verification and limitations.
 
 **Central question.** What does Hilbert–Schmidt orthogonality buy operationally?
 
-**Understanding target.** Derive $`\langle u_i|u_j\rangle=\operatorname{Tr}(U_i^\dagger U_j)/d`$ for the maximally entangled Choi vectors. Understand the induced isometric embedding from the error space and why an orthogonal unitary family can have at most $`d^2`$ members.
+**Understanding target.** Derive $`\langle u_i|u_j\rangle=\mathrm{Tr}(U_i^\dagger U_j)/d`$ for the maximally entangled Choi vectors. Understand the induced isometric embedding from the error space and why an orthogonal unitary family can have at most $`d^2`$ members.
 
 **Prerequisites.** M03, M07.
 

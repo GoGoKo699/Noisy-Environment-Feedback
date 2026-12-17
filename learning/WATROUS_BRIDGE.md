@@ -120,7 +120,7 @@ For M07–M10, prepare a reference maximally entangled with the data:
 \qquad |u_i\rangle=(I\otimes U_i)|\Phi_d\rangle.
 ```
 
-Their inner products are $`\langle u_i|u_j\rangle= \operatorname{Tr}(U_i^\dagger U_j)/d`$. Thus Hilbert–Schmidt orthogonality
+Their inner products are $`\langle u_i|u_j\rangle= \mathrm{Tr}(U_i^\dagger U_j)/d`$. Thus Hilbert–Schmidt orthogonality
 of the given unitary errors is exactly orthogonality of normalized Choi
 vectors. A reference register is not an extra communication resource:
 it tests whether unknown, possibly entangled input data are preserved.
@@ -265,7 +265,7 @@ binary-input reporting channel has a finite, asymmetric output alphabet.
 Put $`a_z=W(z\mid0)`$, $`b_z=W(z\mid1)`$, and $`u=2p-1`$.
 The spectral objective is convex in one effect $`E`$ with
 $`0\le E\le I`$. Extreme effects are projections. For rank-one
-projections on the binary bath let $`x=\operatorname{Tr}(EZ)`$, so
+projections on the binary bath let $`x=\mathrm{Tr}(EZ)`$, so
 $`-1\le x\le1`$. Each weighted Choi branch has determinant
 $`pq a_zb_z`$ and trace
 
@@ -314,7 +314,7 @@ $`k`$ coordinates. With $`\pi_{r+1}=0`$, its diagonal prior matrix
 has the layer decomposition
 
 ```math
-D=\operatorname{diag}(\pi)
+D=\mathrm{diag}(\pi)
 =\sum_{k=1}^r(\pi_k-\pi_{k+1})\Pi_k.
 ```
 

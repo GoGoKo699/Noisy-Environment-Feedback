@@ -35,7 +35,7 @@ The effect need not extract the Pauli label. A rank-one projective measurement i
 
 ### Converse
 
-Let $`D=\operatorname{diag}(p,1-p)`$, and put $`B_z=a_zE+b_z(I-E)`$. The normalized Choi vectors of $`I`$ and $`Z`$ are orthogonal. Let $`J`$ be the isometry identifying the two environmental coordinates with these two Choi vectors. The subnormalized reference–data state for a report $`z`$ is
+Let $`D=\mathrm{diag}(p,1-p)`$, and put $`B_z=a_zE+b_z(I-E)`$. The normalized Choi vectors of $`I`$ and $`Z`$ are orthogonal. Let $`J`$ be the isometry identifying the two environmental coordinates with these two Choi vectors. The subnormalized reference–data state for a report $`z`$ is
 
 ```math
 \rho_z=J\sqrt D\, B_z^{\mathsf T}\sqrt D\,J^\dagger .
@@ -52,7 +52,7 @@ Transposition does not affect the eigenvalues here. This is a convex function of
 For $`E=0`$ or $`E=I`$, the report is independent of the environmental error and the upper bound is $`p`$. For a rank-one projection take
 
 ```math
-x=\operatorname{Tr}(EZ)\in[-1,1].
+x=\mathrm{Tr}(EZ)\in[-1,1].
 ```
 
 Each weighted matrix has trace $`t_z(x)`$ and determinant $`p(1-p)a_zb_z`$, since $`B_z`$ has eigenvalues $`a_z,b_z`$. Consequently its largest eigenvalue is
