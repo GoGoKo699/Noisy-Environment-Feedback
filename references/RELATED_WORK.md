@@ -13,6 +13,8 @@ The classical iid rate follows standard discrete-memoryless source coding, chann
 
 ## Adjacent repository questions
 
+- [Mixed-Bath-Feedback-Recovery](https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery): physical separability across the bath–purifier split, clean detector frontier and the exact PPT threshold witness under hidden replacement. The [noisy transfer](../science/mixed-bath-transfer.md) derives the unrestricted four-symbol global optimum. The two-qubit PPT criterion is inherited from M. Horodecki, P. Horodecki and R. Horodecki, [Separability of mixed states: necessary and sufficient conditions](https://arxiv.org/abs/quant-ph/9605038), *Phys. Lett. A* **223**, 1–8 (1996).
+
 - [Quantum-Temporal-Feedback-Eraser](https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser): optical timing uncertainty before feedback encoding versus noisy transmission of the chosen report after a general helper measurement.
 - [Tetrahedral-Environment-Erasure](https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure): locality constraints on erasure measurements rather than the present report channel.
 - [Qutrit-Environment-Memory](https://github.com/GoGoKo699/Qutrit-Environment-Memory): a sequential bath-memory/heralded reversal problem, not deterministic correction of orthogonal random unitaries.

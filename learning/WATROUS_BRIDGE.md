@@ -24,7 +24,7 @@ within one common mathematical framework. It is not a textbook treatment
 of this particular noisy-feedback restoration problem. This bridge
 supplies the connection of that framework to conditional corrections,
 the finite classical coding converse, the biased binary dephasing example,
-and the rate question. The [30-milestone map](MILESTONES.md) connects these
+the four-symbol mixed-bath instance, and the rate question. The [30-milestone map](MILESTONES.md) connects these
 ideas; the [model](../science/model.md) owns the precise conventions and
 theorem domains.
 
@@ -387,6 +387,22 @@ prevent fidelity from vanishing. The rate threshold leaves
 equality at capacity and finer second-order behavior open in
 this general model. The finite-shot coherent advantage and an
 unchanged first-order rate are therefore consistent.
+
+## Transfer to a physically split environment
+
+For M17, M18 and M30, [the mixed-bath transfer](../science/mixed-bath-transfer.md)
+keeps the same effective reports and trace-one witness but fixes a physical
+bath–purifier split. Read Watrous [§§2.2.1–2.2.2, 2.3.1–2.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf),
+[§§3.2–3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf),
+[§4.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf) and
+[§§6.1, 6.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf)
+for channel representations, discrimination, mixed-unitary maps and separability.
+The noisy identity contribution is present in every effective effect; replacement
+is not announced. Arbitrary environment basis change permits the unrestricted
+four-symbol optimum but may not preserve physical separability. Apply PPT
+only in the physical basis. The separable four-effect construction beats
+one-half fidelity analytically without proving global separable optimality
+or LOCC realizability.
 
 ## Connecting the complete story
 

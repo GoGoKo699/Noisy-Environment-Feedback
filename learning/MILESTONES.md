@@ -6,7 +6,7 @@ This project-defined map organizes the scientific story into exactly
 milestones**. The background builds the channel, environment, measurement,
 distance and classical information language; the narrative needs more room
 to connect the uniform finite-code converse, biased correction, finite-block
-bound and asymptotic strong converse. Both phases progress from local
+bound, a hidden-replacement mixed-bath transfer, and asymptotic strong converse. Both phases progress from local
 mathematical objects to their global operational meaning.
 
 The single educational anchor is John Watrous's *The Theory of Quantum
@@ -230,7 +230,7 @@ statements, verification and limitations.
 
 **Prerequisites.** M06–M08, M14.
 
-**Conceptual connection.** The transpose represents a fixed-basis algebraic contraction, not a physical operation. Off-diagonal terms in an effect can create coherent conditional branches; discarding them is not assumed in the converse.
+**Conceptual connection.** The transpose represents a fixed-basis algebraic contraction, not a physical operation. Off-diagonal terms in an effect can create coherent conditional branches; discarding them is not assumed in the converse. In the [mixed-bath transfer](../science/mixed-bath-transfer.md#effective-noisy-effects), apply the same contraction to a physical detector: the effective effect retains an identity term from hidden replacement.
 
 **Canonical sources.** [Uniform eigenvalue reduction](../science/uniform-coding.md#proof-part-1-reduce-arbitrary-quantum-strategies-to-an-eigenvalue-payoff). Anchor: Watrous [§§2.2.2, 2.3.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
 
@@ -242,7 +242,7 @@ statements, verification and limitations.
 
 **Prerequisites.** M09, M12, M17.
 
-**Conceptual connection.** The spectral upper bound includes nonunitary recovery and private receiver ancillas. It need not be tight separately for every effect; the final converse need only bound all attainable strategies.
+**Conceptual connection.** The spectral upper bound includes nonunitary recovery and private receiver ancillas. In the [unrestricted mixed-bath optimum](../science/mixed-bath-transfer.md#exact-global-optimum-without-separability), use a pure-state discrimination SDP and concavity, and check that real quaternion witnesses are unitary. It need not be tight separately for every effect; the final converse need only bound all attainable strategies.
 
 **Canonical sources.** [Uniform eigenvalue reduction](../science/uniform-coding.md#proof-part-1-reduce-arbitrary-quantum-strategies-to-an-eigenvalue-payoff). Anchor: Watrous [§1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§2.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
 
@@ -382,10 +382,10 @@ statements, verification and limitations.
 
 **Central question.** Under what conditions can environmental detector choice trade off against classical report reliability?
 
-**Understanding target.** Connect uniform orthogonality and the finite classical-code law, the strict coherent binary advantage and its exact restricted domain, the unequal finite-block bounds, and the first-order threshold with strong converse. Distinguish exact one-/aggregate-use optimum from asymptotic vanishing error, complete channel restoration from preserving one state, and full-bath access from an already classical environment. Identify the inherited channel, measurement, signaling-dimension and coding ingredients and their project-specific combinations.
+**Understanding target.** Connect uniform orthogonality and the finite classical-code law, the strict coherent binary advantage and its exact restricted domain, the unequal finite-block bounds, and the first-order threshold with strong converse. Explain how the physical two-qubit PPT constraint allows a nonprojective hidden-replacement witness beating one-half without settling its exact optimum. Distinguish exact one-/aggregate-use optimum from asymptotic vanishing error, complete channel restoration from preserving one state, and full-bath access from an already classical environment. Identify the inherited channel, measurement, signaling-dimension and coding ingredients and their project-specific combinations.
 
 **Prerequisites.** M14, M22, M27–M29.
 
 **Conceptual connection.** Explain why a finite-shot advantage is compatible with an unchanged first-order reporting threshold. Assess which theorem ceases to apply if the ensemble is nonorthogonal, purification is incomplete, the receiver gets extra quantum resources, or the rate reaches the threshold. Matching finite numerical checks do not replace universal proofs, establish experimental feasibility, or exhaustively certify novelty.
 
-**Canonical sources.** [Model](../science/model.md); [uniform coding](../science/uniform-coding.md); [biased feedback](../science/biased-feedback.md); [rate and interpretation](../science/rate.md). Anchor: [Watrous bridge](WATROUS_BRIDGE.md), integrating the targeted sections above.
+**Canonical sources.** [Model](../science/model.md); [uniform coding](../science/uniform-coding.md); [biased feedback](../science/biased-feedback.md); [rate and interpretation](../science/rate.md); [mixed-bath transfer](../science/mixed-bath-transfer.md). Anchor: [Watrous bridge](WATROUS_BRIDGE.md), integrating the targeted sections above.

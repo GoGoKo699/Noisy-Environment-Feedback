@@ -7,6 +7,7 @@ and frame subsets, and reconstructs concrete corrected Choi matrices.
 """
 from itertools import combinations, combinations_with_replacement, product
 import numpy as np
+from verify_mixed_bath_transfer import check_mixed_bath_transfer
 
 TOL = 2e-10
 RNG = np.random.default_rng(20261217)
@@ -410,6 +411,7 @@ def main():
     check_binary_dmc()
     check_bsc_formula()
     check_nonuniform_envelope()
+    check_mixed_bath_transfer()
     print("PASS. Finite numerical verification only; universal optimality follows from the analytical proofs.")
 
 
