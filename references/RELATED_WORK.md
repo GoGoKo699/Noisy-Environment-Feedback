@@ -1,0 +1,21 @@
+# Related work and attribution
+
+## Environment-assisted correction and communication
+
+- M. Gregoratti and R. F. Werner, [On quantum error-correction by classical feedback in discrete time](https://arxiv.org/abs/quant-ph/0403092), *J. Math. Phys.* **45**, 2600 (2004). Environment measurement and classical outcome-dependent correction, including random-unitary reversibility. We inherit this operational framework but explicitly insert a noisy classical channel between measurement and recovery and optimize both.
+- F. Buscemi, G. Chiribella and G. M. D'Ariano, [Inverting quantum decoherence by classical feedback from the environment](https://doi.org/10.1103/PhysRevLett.95.090501), *Phys. Rev. Lett.* **95**, 090501 (2005). Inversion of decoherence and the amount of classical information. This is a noiseless-feedback predecessor; our finite-channel converse and biased report tradeoff address a different constraint.
+- P. E. Frenkel and M. Weiner, [Classical information storage in an n-level quantum system](https://arxiv.org/abs/1304.5723), *Commun. Math. Phys.* **340** (2015). The signaling-dimension theorem (Theorem 3 in arXiv v3) already implies the classical payoff domination used in the uniform converse. The determinant argument in this repository is a self-contained specialization of this inherited simulation principle, not a new signaling-dimension theorem.
+- P. E. Frenkel, [Classical simulations of communication channels](https://doi.org/10.22331/q-2022-06-29-751), *Quantum* **6**, 751 (2022). A related general simulation framework and mixed-discriminant methods.
+- S. S. Szigeti, A. R. R. Carvalho, J. G. Morley and M. R. Hush, [Ignorance Is Bliss: General and Robust Cancellation of Decoherence via No-Knowledge Quantum Feedback](https://doi.org/10.1103/PhysRevLett.113.020407), *Phys. Rev. Lett.* **113**, 020407 (2014). Coherent/no-knowledge monitoring and feedback in a continuous-time setting. The biased discrete phase-flip measurement exploits this kind of mechanism; our claim is the finite arbitrary-POVM/global-recovery optimum under the specified report noise, not invention of the basis.
+- P. Bej, S. Halder and S. Sengupta, [Optimal teleportation fidelity and its deviation in noisy scenarios](https://arxiv.org/abs/2102.01022), and R. Weinar, W. Laskowski and M. Pawłowski, [Activation of entanglement in teleportation](https://arxiv.org/abs/1305.3443). These works motivate the teleportation instance; the theorem here covers arbitrary helper measurements for a furnished uniform orthogonal-unitary dilation and an arbitrary finite reporting channel, with a reference-complete error criterion.
+
+The classical iid rate follows standard discrete-memoryless source coding, channel coding and the channel strong converse; see T. M. Cover and J. A. Thomas, *Elements of Information Theory*, second edition (Wiley, 2006), chapters 5 and 7. We use the quantum-information conventions of J. Watrous, [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) (Cambridge, 2018).
+
+## Adjacent repository questions
+
+- [Quantum-Temporal-Feedback-Eraser](https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser): optical timing uncertainty before feedback encoding versus noisy transmission of the chosen report after a general helper measurement.
+- [Tetrahedral-Environment-Erasure](https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure): locality constraints on erasure measurements rather than the present report channel.
+- [Qutrit-Environment-Memory](https://github.com/GoGoKo699/Qutrit-Environment-Memory): a sequential bath-memory/heralded reversal problem, not deterministic correction of orthogonal random unitaries.
+- [Quantum-Syndrome-Feedback](https://github.com/GoGoKo699/Quantum-Syndrome-Feedback): repeated hidden rotation and causal syndrome recovery, rather than a known dilation and fixed stochastic reporting channel.
+
+The overlapping mathematical mechanisms are not claimed as novel. The specific contribution investigated here is the exact uniform coding identity in this correction model, the departure from label-first coding under bias, and the sharp consequences and finite-block/rate bounds derived in the scientific account. This is a bounded related-work comparison, not an exhaustive priority or publication claim.

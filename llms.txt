@@ -1,0 +1,14 @@
+# Noisy Environment Feedback
+
+> Environment-assisted correction with a finite noisy classical report channel, full supplied purifying environment, known orthogonal random-unitary errors and arbitrary POVM/CPTP recovery.
+
+## Results and proof boundaries
+- [Model and scoring](science/model.md)
+- [Uniform orthogonal error coding identity](science/uniform-coding.md)
+- [Exact biased I/Z phase-flip optimum, binary-input report channels](science/biased-feedback.md)
+- [Nonuniform spectrum-layer converse and iid entropy/capacity threshold](science/rate.md)
+- [Related work and inherited theorems](references/RELATED_WORK.md)
+- [Reproducible calculations](verification/README.md)
+- [Educational anchor and learning route](learning/README.md)
+
+Uniform-error optimal entanglement fidelity equals best classical coding success; optimal half-diamond error equals one minus that success. Biased binary phase flips admit a strict advantage via coherent environment measurement and conditional phase alignment under report noise. Finite-block nonuniform spectrum-layer converse implies the iid strong converse. The general nonuniform finite-block optimum is not established. The setting does not claim access to a purification is free or possible for arbitrary physical baths. See the linked proofs for assumptions and attribution.
