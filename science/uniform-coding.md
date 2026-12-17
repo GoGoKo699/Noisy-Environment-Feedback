@@ -90,7 +90,7 @@ For any index set $`T`$, define $`E_T=\sum_{\ell\in T}v_\ell v_\ell^\dagger`$. T
 
 Indeed $`0\preceq E_T\preceq I_r`$, so the determinant is the product of numbers $`1-\lambda_j(E_T)`$ in $`[0,1]`$ and is at most the smallest factor. Equivalently $`\Pr(S\cap T\neq\varnothing)\geq\lambda_{\max}(E_T)`$.
 
-Fix a receiver outcome $`z`$ and let $`T_z(t)=\{\ell:W(z|b(\ell))\geq t\}`$ for $`0<t\leq1`$. The layer-cake identity gives
+Fix a receiver outcome $`z`$ and let $`T_z(t)=\{\ell:W(z|b(\ell))\geq t\}`$ for $`0\lt t\leq1`$. The layer-cake identity gives
 
 ```math
 \begin{aligned}
@@ -138,7 +138,7 @@ On a correctly decoded record the correction equals identity, and on an incorrec
 =\begin{cases}1,&j(z)=i,\\0,&j(z)\ne i.\end{cases}
 ```
 
-Thus $`F_e(\mathcal C)=P_{\mathrm{cl}}(r,W)`$, attaining the converse. Put $`P=P_{\mathrm{cl}}(r,W)`$. For $`P<1`$, write the same corrected channel as $`P\operatorname{id}+(1-P)\mathcal M`$ where $`\mathcal M`$ is the normalized mixture of wrong-correction channels. The distance between channels is at most two in diamond norm, so $`\delta_\diamond(\mathcal C)\leq 1-P`$. At $`P=1`$, the channel is exactly identity.
+Thus $`F_e(\mathcal C)=P_{\mathrm{cl}}(r,W)`$, attaining the converse. Put $`P=P_{\mathrm{cl}}(r,W)`$. For $`P\lt 1`$, write the same corrected channel as $`P\operatorname{id}+(1-P)\mathcal M`$ where $`\mathcal M`$ is the normalized mixture of wrong-correction channels. The distance between channels is at most two in diamond norm, so $`\delta_\diamond(\mathcal C)\leq 1-P`$. At $`P=1`$, the channel is exactly identity.
 
 Conversely, every protocol has half-diamond error at least $`1-F_e(\mathcal C)`$ by the [Choi test](model.md#two-exact-objectives), and the fidelity converse imposes $`1-F_e(\mathcal C)\geq1-P`$. The maximizing classical code attains the lower bound with equality. This completes both halves of the theorem. Orthogonality of the unknown-input error *unitaries* is the key reason why the channel-level error equals the decoder failure probability; no assumption of distinguishable actual data outputs is needed.
 
