@@ -52,12 +52,14 @@ Its adjoint is completely positive, so $`H_z\succeq0`$. The normalized Choi conv
 =\frac{\mathrm{Tr}\mathcal R_z(I_D)}{d}=1.
 ```
 
-The last step uses trace preservation, **not unitality**. This is why the bound applies to general recovery channels, rather than assuming a unitary recovery. It follows that
+The last step uses trace preservation, **not unitality**. This is why the bound applies to general recovery channels, rather than assuming a unitary recovery. It follows that the following bound holds.
+
+**Equation (1).**
 
 ```math
 F_e(\mathcal C)=\sum_z\mathrm{Tr}(H_z\sigma_z)
 \leq\sum_z\lambda_{\max}(\sigma_z)
-=\frac1r\sum_z\lambda_{\max}(F_z).\tag{1}
+=\frac1r\sum_z\lambda_{\max}(F_z).
 ```
 
 The remaining problem is to bound the sum of maximum eigenvalues for one POVM and many post-report linear combinations of its effects. Bounding each term separately by $`\max_y W(z|y)`$ would neglect that the same detector must work for every $`z`$ and would not recover the limit of just $`r`$ classical codewords.
@@ -104,10 +106,12 @@ Fix a receiver outcome $`z`$ and let $`T_z(t)=\{\ell:W(z|b(\ell))\geq t\}`$ for 
 
 The penultimate step uses convexity of maximum eigenvalue. The integral reduces to a finite sum across the finitely many likelihood thresholds. Crucially, the distribution over frames is independent of $`z`$. Summing these inequalities therefore produces **one** sampled frame whose total score is at least the quantum eigenvalue sum:
 
+**Equation (2).**
+
 ```math
 \sum_z\lambda_{\max}(F_z)
 \leq\mathbb E_S\sum_z\max_{\ell\in S}W(z|b(\ell))
-\leq\max_{(y_1,\ldots,y_r)}\sum_z\max_i W(z|y_i).\tag{2}
+\leq\max_{(y_1,\ldots,y_r)}\sum_z\max_i W(z|y_i).
 ```
 
 Each sampled frame supplies an admissible multiset of $`r`$ classical codewords. Combining (1) and (2) proves the universal converse. Although determinant sampling appears in the proof, an actual correction protocol need not generate or store samples: the statement guarantees that some classical code has score at least as large as any given POVM.
