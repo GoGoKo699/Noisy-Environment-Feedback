@@ -62,7 +62,7 @@ fixing a tensor factor ordering.
 | $`\mu(y)`$ | Helper effect $`E_y`$ | Positive operator for measurement outcome $`y`$ |
 | $`J(\Phi)`$ | Normalized Choi state of $`\Phi`$ | For a trace-preserving channel with input dimension $`d`$, divide Watrous's unnormalized Choi matrix by $`d`$, and reorder factors if needed |
 | $`F(P,Q)`$ | Pure-target overlap in entanglement fidelity | The convention in Watrous is the root fidelity, so for a state $`\rho`$ and pure target $`\phi`$, $`F(\rho,\phi)^2=\mathrm{Tr}(\rho\phi)`$ |
-| Completely bounded trace norm | Diamond norm $`\|\cdot\|_\diamond`$ | Norm of a channel difference allowing an untouched reference; project error convention includes $`1/2`$ |
+| Completely bounded trace norm | Diamond norm $`\lVert\cdot\rVert_\diamond`$ | Norm of a channel difference allowing an untouched reference; project error convention includes $`1/2`$ |
 | Base-two entropy | Base-two entropy and capacity | Bits per noise use and bits per report use respectively |
 
 Subscripts distinguish the data, reference, helper's environment, and
