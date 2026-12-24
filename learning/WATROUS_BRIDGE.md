@@ -383,10 +383,15 @@ optimal half-diamond error to one below the threshold. This is a
 **strong converse** even for collective environment measurements
 and joint correction. A deterministic noise law needs no report;
 a zero-capacity report with nondeterministic IID errors cannot
-prevent fidelity from vanishing. The rate threshold leaves
-equality at capacity and finer second-order behavior open in
-this general model. The finite-shot coherent advantage and an
-unchanged first-order rate are therefore consistent.
+prevent fidelity from vanishing. The strict rate inequalities leave the critical window to the next argument.
+
+## From the best uniform code to a code for every prior
+
+For M28–M30, return to [Watrous, §8.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.8.pdf) for fixed-length coding and the distinction between a message count and the number of channel uses. The normal approximation used in the [comparison theorem](../science/coherent-advantage.md) comes from [Hayashi, Theorem 2](https://arxiv.org/pdf/0801.2242).
+
+Try the prior $`(1/2,1/3,1/6)`$ and one noiseless bit. Two decoded labels can cover at most $`5/6`$ of the input mass. Uniform codes have scores $`1,1,2/3`$ at sizes one, two and three. The rank bound therefore gives $`R=17/18`$. The bound leaves slack because the three uniform codes need not use the same receiver. With a paid second bit the receiver can distinguish all three labels.
+
+The header construction groups labels by the success of a uniform code of their rank. It tells the receiver which code to use. Revisit the proof with a header of length proportional to the square root of the block length. That header shifts the second-order offset by a constant, showing why the smaller header in the construction matters.
 
 ## Transfer to a physically split environment
 

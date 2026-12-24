@@ -11,6 +11,12 @@
 
 The classical iid rate follows standard discrete-memoryless source coding, channel coding and the channel strong converse; see T. M. Cover and J. A. Thomas, *Elements of Information Theory*, second edition (Wiley, 2006), chapters 5 and 7. We use the quantum-information conventions of J. Watrous, [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) (Cambridge, 2018).
 
+## Classical coding at the threshold
+
+[Hayashi, Theorem 2](https://arxiv.org/pdf/0801.2242) provides the fixed-error coding limit for a finite memoryless classical channel. [Yaguchi and Hayashi, Theorem 2](https://arxiv.org/pdf/1701.03290) derive a switched Gaussian law for classical joint source–channel coding with a Markov source. [Wang, Ingber and Kochman](https://doi.org/10.1109/ISIT.2012.6283736) study the success exponent for classical memoryless source–channel coding with a distortion criterion.
+
+The [coherent advantage bound](../science/coherent-advantage.md) compares the full quantum optimization with optimal classical decoding directly. Its one-shot inequalities require no memoryless source assumption. The header construction transfers the classical success profile to two quantum objectives uniformly over finite error priors. The Gaussian law for classical communication and the classical strong converse are inherited.
+
 ## Adjacent repository questions
 
 - [Mixed-Bath-Feedback-Recovery](https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery): physical separability across the bath–purifier split, clean detector frontier and the exact PPT threshold witness under hidden replacement. The [noisy transfer](../science/mixed-bath-transfer.md) derives the unrestricted four-symbol global optimum. The two-qubit PPT criterion is inherited from M. Horodecki, P. Horodecki and R. Horodecki, [Separability of mixed states: necessary and sufficient conditions](https://arxiv.org/abs/quant-ph/9605038), *Phys. Lett. A* **223**, 1–8 (1996).

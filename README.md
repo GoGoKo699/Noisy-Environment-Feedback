@@ -1,5 +1,9 @@
 # Noisy Environment Feedback
-Exact environment-assisted quantum correction when the environment helper's classical report passes through a noisy channel.
+**How much can a coherent measurement of the environment improve quantum error correction when the classical report is noisy?**
+
+If the best classical code for the error labels fails with probability $`e`$, every coherent detector has entanglement infidelity and half-diamond error at least $`e^2/2`$. A biased phase flip attains the quadratic power. With many uses of a fixed finite memoryless report channel of positive capacity and positive minimum dispersion, the additive advantage vanishes uniformly over all error priors.
+
+The [proof and coding construction](science/coherent-advantage.md) count the short message identifying the code inside the same reporting budget. They also give the success probability at the entropy threshold, including when two capacity-achieving inputs have different dispersions.
 
 ## Results
 
@@ -12,6 +16,8 @@ Exact environment-assisted quantum correction when the environment helper's clas
 The model counts all trials and one use of the specified aggregate report channel. It assumes the complete supplied purifying environment, known orthogonal unitary errors and ideal processing. It adds neither a noiseless quantum/classical link nor protected storage for the input. The inherited signaling-dimension theorem and earlier environment-assisted correction/no-knowledge feedback are credited; the focus here is their operational consequences under finite noisy reporting.
 
 ## Read the results
+
+Run `python verification/verify_results.py` with NumPy installed for the full finite suite.
 
 - [Scientific account](science/README.md) — model, theorem, biased optimum, mixed-bath transfer, and repeated-error rate.
 - [Reproduce the calculations](verification/README.md) — deterministic finite-dimensional tests and numerical examples.
