@@ -358,13 +358,13 @@ statements, verification and limitations.
 
 **Central question.** How can the uniform theorem constrain a nonuniform orthogonal-error ensemble?
 
-**Understanding target.** Sort the error prior and decompose its diagonal matrix into weighted nested projections. Move the diagonal prior between the two factors of a positive product, use maximum-eigenvalue subadditivity, and compress the bath POVM to each nested support. Apply M21 on every compressed space to derive the weighted uniform-code upper bound, compared against the nonuniform label-first lower bound.
+**Understanding target.** Sort the error prior and decompose its diagonal matrix into weighted nested projections. Move the diagonal prior between the two factors of a positive product, use maximum-eigenvalue subadditivity, and compress the bath POVM to each nested support. Apply M21 on every compressed space to derive the weighted uniform-code upper bound, compared against the nonuniform label-first lower bound. Use monotonicity and a random permutation of the first i labels to derive the rank and logarithmic bounds. Explain why M27 makes the quadratic power sharp.
 
 **Prerequisites.** M12, M18, M21–M22, M26.
 
 **Conceptual connection.** The spectral prior decomposition is used only to prove a bound; it is not a supplied type label or extra report. The uniform and deterministic cases collapse to equalities, whereas biased finite-block cases can leave a gap.
 
-**Canonical sources.** [General finite-block bounds](../science/rate.md#general-finite-block-bounds). Anchor: Watrous [§1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§1.2.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [Rank comparison](../science/coherent-advantage.md#one-classical-number-bounds-both-scores) and [General finite-block bounds](../science/rate.md#general-finite-block-bounds). Anchor: Watrous [§1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§1.2.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
 
 ### M29 The exact IID reporting threshold and strong converse
 
@@ -374,18 +374,18 @@ statements, verification and limitations.
 
 **Prerequisites.** M13, M16, M22, M28.
 
-**Conceptual connection.** The converse covers arbitrary joint detectors and jointly acting receivers; it does not assume that they reveal classical error words. Strict rate inequalities leave the equality threshold and second-order coherent advantages unresolved.
+**Conceptual connection.** The converse covers arbitrary joint detectors and jointly acting receivers; it does not assume that they reveal classical error words. At the threshold, group labels by success probability. Charge a header whose length is negligible on the square-root scale. Prove that the uniform-code success changes by a vanishing amount at every rank when those uses are removed. Explain where positive minimum dispersion enters.
 
-**Canonical sources.** [IID report theorem](../science/rate.md#iid-errors-and-a-memoryless-noisy-report); [achievability](../science/rate.md#achievability-ordinary-source-and-channel-coding); [strong converse](../science/rate.md#strong-converse-collective-detectors-do-not-defeat-the-rate-threshold); [degenerate cases](../science/rate.md#degenerate-cases). Anchor: Watrous [§§5.1.1–5.1.2, 5.3.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf), [§§8.1.1–8.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.8.pdf); the classical strong-converse argument is supplied locally.
+**Canonical sources.** [Same-budget theorem](../science/coherent-advantage.md#the-same-number-of-report-uses) and [IID report theorem](../science/rate.md#iid-errors-and-a-memoryless-noisy-report); [achievability](../science/rate.md#achievability-ordinary-source-and-channel-coding); [strong converse](../science/rate.md#strong-converse-collective-detectors-do-not-defeat-the-rate-threshold); [degenerate cases](../science/rate.md#degenerate-cases). Anchor: Watrous [§§5.1.1–5.1.2, 5.3.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf), [§§8.1.1–8.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.8.pdf); the classical strong-converse argument is supplied locally.
 
 ### M30 The complete scientific story
 
 **Central question.** Under what conditions can environmental detector choice trade off against classical report reliability?
 
-**Understanding target.** Connect uniform orthogonality and the finite classical-code law, the strict coherent binary advantage and its exact restricted domain, the unequal finite-block bounds, and the first-order threshold with strong converse. Explain how the physical two-qubit PPT constraint allows a nonprojective hidden-replacement witness beating one-half without settling its exact optimum. Distinguish exact one-/aggregate-use optimum from asymptotic vanishing error, complete channel restoration from preserving one state, and full-bath access from an already classical environment. Identify the inherited channel, measurement, signaling-dimension and coding ingredients and their project-specific combinations.
+**Understanding target.** Connect uniform orthogonality and the finite classical-code law, the strict coherent binary advantage and its exact restricted domain, the quadratic limit on improvement, the strong converse and the common second-order success profile. Use the harmonic sum bound to compare log rank and surprisal. Explain how the physical two-qubit PPT constraint allows a nonprojective hidden-replacement witness beating one-half without settling its exact optimum. Distinguish exact one-/aggregate-use optimum from asymptotic vanishing error, complete channel restoration from preserving one state, and full-bath access from an already classical environment. Identify the inherited channel, measurement, signaling-dimension and coding ingredients and their project-specific combinations.
 
 **Prerequisites.** M14, M22, M27–M29.
 
-**Conceptual connection.** Explain why a finite-shot advantage is compatible with an unchanged first-order reporting threshold. Assess which theorem ceases to apply if the ensemble is nonorthogonal, purification is incomplete, the receiver gets extra quantum resources, or the rate reaches the threshold. Matching finite numerical checks do not replace universal proofs, establish experimental feasibility, or exhaustively certify novelty.
+**Conceptual connection.** Explain why a finite-shot advantage is compatible with an unchanged first-order reporting threshold. Assess which theorem ceases to apply if the ensemble is nonorthogonal, purification is incomplete, the receiver gets extra quantum resources, or the minimum dispersion vanishes. Matching finite numerical checks do not replace universal proofs, establish experimental feasibility, or exhaustively certify novelty.
 
-**Canonical sources.** [Model](../science/model.md); [uniform coding](../science/uniform-coding.md); [biased feedback](../science/biased-feedback.md); [rate and interpretation](../science/rate.md); [mixed-bath transfer](../science/mixed-bath-transfer.md). Anchor: [Watrous bridge](WATROUS_BRIDGE.md), integrating the targeted sections above.
+**Canonical sources.** [Model](../science/model.md); [uniform coding](../science/uniform-coding.md); [biased feedback](../science/biased-feedback.md); [rate](../science/rate.md), [threshold profile](../science/coherent-advantage.md#at-the-entropy-threshold); [mixed-bath transfer](../science/mixed-bath-transfer.md). Anchor: [Watrous bridge](WATROUS_BRIDGE.md), integrating the targeted sections above.

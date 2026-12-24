@@ -41,3 +41,9 @@ The transfer check can also run alone as `python verification/verify_mixed_bath_
 The final output line is `PASS. Finite numerical verification only; universal optimality follows from the analytical proofs.`
 
 Return to the [scientific account](../science/README.md) for hypotheses, exact statements, and proofs.
+
+## Rank bounds and the paid header
+
+Run `python verification/check_advantage.py` or use the full suite. For 210 four-label prior and binary link instances the check enumerates every deterministic encoder, scores the best posterior decision and repeats the calculation with a separate noiseless header bit. Probability sums are rational. The logarithmic bound and four independent corrected Kraus trace comparisons use an absolute tolerance of 1e-13. A three-label example resolves the difference between one and two available report bits. Expect `Rank and header checks: 210 cases, 4 direct Kraus tests.`
+
+These tests examine finite inequalities and the biased witness. The [uniform limiting profile](../science/coherent-advantage.md#the-same-number-of-report-uses) follows from the proof.
